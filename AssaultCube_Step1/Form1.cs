@@ -25,7 +25,7 @@ namespace AssaultCube_Step1
         private void ExitBT_Click(object sender, EventArgs e)
         {
             DialogResult result; //닫기 실행할건지
-            result = MessageBox.Show("종료하시겠습니까?", "종료", MessageBoxButtons.OKCancel);
+            result = MessageBox.Show("종료하시겠습니까?", "종료 확인", MessageBoxButtons.OKCancel);
 
             if (result == DialogResult.OK)
             {
